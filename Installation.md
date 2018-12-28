@@ -9,7 +9,7 @@ Then just clone the github repository:
 git clone git@github.com:pereiramemo/AGS-and-ACN-tools.git
 ```
 
-Both images are in [dockerhub](https://hub.docker.com/). These will be downloaded automatically the first time you run the scripts. The download of the epereira/ags image may take a few minutes (depending on your internet speed connection), since it contains an [UProC](http://uproc.gobics.de/) database of single copy genes.
+Both images are in [dockerhub](https://hub.docker.com/) and will be downloaded automatically the first time you run the run_*.sh scripts. The download of the first image (epereira/ags) may take a few minutes (depending on your internet speed connection), since it contains an [UProC](http://uproc.gobics.de/) database of single copy genes.
 
 If you are updating a previous version, it is recommended to remove the old images and do a fresh download:
 ```
