@@ -1,30 +1,44 @@
-The run_ags.sh and run_16Sacn.sh scripts to run the docker images, which include all the code, dependencies and data used to compute the Average Genome Size (AGS) and the 16S rRNA gene Average Copy Number (16S-ACN). Given that we are using [docker](https://www.docker.com/), if your user is not in the [docker group](https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user) in Linux or Mac OS, the run_\*.bash scripts have to be executed with sudo.
+The run_ags.sh and run_16Sacn.sh scripts to run the docker images, which include all the code, dependencies and data used to compute the Average Genome Size (AGS) and the 16S rRNA gene Average Copy Number (ACN). Given that we are using [docker](https://www.docker.com/), if your user is not in the [docker group](https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user) in Linux or Mac OS, the run_\*.bash scripts have to be executed with sudo.
 
 
 ### 1. ags.sh
 
-./run_ags.sh . . --help
-
-  Usage: ./ags_compute.bash <options>
-  [-h|--help] [-b|-bp_total INT] ][-io|--input_orfs  FILE] [-in|--input_fna FILE]
-  [-l|--length INT] [-o|--output_prefix CHAR] [-s|--sample_name CHAR]
-  [-scd|--save_completentary_data y|n] [-t|--nslots INT]
+Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
+  [-h|--help] [-b|-bp_total INT] [-l|--length INT] [-o|--output_prefix CHAR] 
+  [-s|--sample_name CHAR] [-scd|--save_completentary_data t|f] [-t|--nslots INT] 
+  [-v|--verbose t|f] [-w|--overwrite t|f] 
 
 -h, --help  print this help
 -b, --bp_total total number of base pairs. It will be computed if not given
--io, --input_orfs ORFs fasta file used to annotate the single copy genes
--in, --input_fna  fasta file used to predict ORFs (if no ORFs file is given). This file will be also used to compute read base par number
 -l, --length  minimum length used to filter by length
 -o, --output_prefix prefix output name (default sample name)
+-od, --output_dir output directory
 -s, --sample_name sample name (default input file name)
--scd, --save_complementary_data y or n, save data used to compute the average genome size (default y)
--t, --nslots  number of slots (used in uproc) (default 2)
+-scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
+-t, --nslots  number of slots (used in UProC and FraggeneScanPlus) (default 2)
+-v, --verbose   t or f, run verbosely (default f)
+-w, --overwrite t or f, overwrite current directory (default f)
+
+<input orfs>: ORFs fasta file used to annotate the single copy genes
+<input fna>: Fasta file used to predict ORFs (if no ORFs file is given); This file will be also used to compute the total number of base pairs
+
 
 #### Example
-
+```
+./run_ags.sh exampe.fna ags_output \
+  --length 100 \
+  --sample_name example \
+  --verbose t \
+  --overwrite t \ 
+  --nslot 4 \
+  --save_complementary_data t
+```
 #### Output
 
-### 2. 16Sacn.sh
+
+
+
+### 2. acn.sh
 
 ./run_16Sacn.sh . . --help
   Usage: ./ags_compute.bash <options>
