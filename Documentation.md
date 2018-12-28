@@ -25,7 +25,7 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 
 #### Example
 ```
-bash ../run_ags.sh example.fna ags_output \
+./run_ags.sh example.fna ags_output \
   --length 100 \
   --sample_name example \
   --verbose t \
@@ -71,7 +71,7 @@ See run_acn.sh . . . --help
 
 #### Example
 ```
-bash ../run_acn.sh example.fna example_ags.tsv acn_output \
+./run_acn.sh example.fna example_ags.tsv acn_output \
   --sample_name example \
   --verbose t \
   --overwrite t \
