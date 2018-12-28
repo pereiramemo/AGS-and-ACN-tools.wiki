@@ -2,7 +2,7 @@ The run_ags.sh and run_acn.sh scripts run the docker images, which include all t
 
 
 ### 1. ags.sh
-
+```
 Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
   [-h|--help] [-b|-bp_total INT] [-l|--length INT] [-o|--output_prefix CHAR] 
   [-s|--sample_name CHAR] [-scd|--save_completentary_data t|f] [-t|--nslots INT] 
@@ -21,7 +21,7 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 
 <input orfs>: ORFs fasta file used to annotate the single copy genes
 <input fna>: Fasta file used to predict ORFs (if no ORFs file is given); This file will be also used to compute the total number of base pairs
-
+```
 
 #### Example
 ```
