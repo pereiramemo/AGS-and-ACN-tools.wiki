@@ -37,11 +37,11 @@ bash ../run_ags.sh example.fna ags_output \
 
 In the ags_output directory we will find the following files:
 
-example_ags.tsv: File with the AGS and number of genomes (NGs) and total number of base pairs (BPs).
-example_orfs.faa: Fasta file with ORF predicted (amino acid) sequences format.
-example_uout.csv: UProC output with the columns sequence number (starting from 1), sequence header up to the first whitespace, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
-example_FBL.fna: input fna file filtered by length (Complementary data).
-example_single_cogs_count.tsv: Count of BPs classified into the 35 single copy genes.
+- **example_ags.tsv**: File with the AGS and number of genomes (NGs) and total number of base pairs (BPs).
+- **example_orfs.faa**: Fasta file with ORF predicted (amino acid) sequences format.
+- **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header up to the first whitespace, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
+- **example_FBL.fna**: input fna file filtered by length (Complementary data).
+- **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes.
 
 ### 2. acn.sh
 
