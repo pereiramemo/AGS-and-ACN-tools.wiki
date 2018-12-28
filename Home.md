@@ -1,5 +1,4 @@
-### Welcome to BiG-MEx wiki!
-
+### Welcome to the wiki of the ags.sh and acn.sh tools!
 
 * How to install ags.sh and 16Sacn.sh see [Installation]()  
 * How to run these tools: see [Documentation]() and [Getting started]()  
