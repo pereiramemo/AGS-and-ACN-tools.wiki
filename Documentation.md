@@ -25,22 +25,27 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 
 #### Example
 ```
-./run_ags.sh exampe.fna ags_output \
+bash ../run_ags.sh example.fna ags_output \
   --length 100 \
   --sample_name example \
   --verbose t \
-  --overwrite t \ 
-  --nslot 4 \
+  --overwrite t \
+  --nslots 4 \
   --save_complementary_data t
 ```
 #### Output
 
+In the ags_output directory we will find the following files:
 
-
+example_ags.tsv: File with the AGS and number of genomes (NGs) and total number of base pairs (BPs).
+example_orfs.faa: Fasta file with ORF predicted (amino acid) sequences format.
+example_uout.csv: UProC output with the columns sequence number (starting from 1), sequence header up to the first whitespace, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
+example_FBL.fna: input fna file filtered by length (Complementary data).
+example_single_cogs_count.tsv: Count of BPs classified into the 35 single copy genes.
 
 ### 2. acn.sh
 
-./run_16Sacn.sh . . --help
+./run_acn.sh . . --help
   Usage: ./ags_compute.bash <options>
   [-h|--help] [-g|--num_gen_eqs NUM] [-i|--input_fasta  FILE] [-id|--identity NUM]
   [-is|--input_smrana FILE] [-e|--evalue NUM] [-nr|--number_of_reads NUM]
@@ -62,5 +67,14 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 
 
 #### Example
+```
+bash ../run_acn.sh example.fna example_ags.tsv acn_output \
+  --sample_name example \
+  --verbose t \
+  --overwrite t \
+  --nslots 4 \
+  --save_complementary_data t
+```
+
 
 #### Output
