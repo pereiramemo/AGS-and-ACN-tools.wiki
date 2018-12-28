@@ -41,30 +41,33 @@ In the ags_output directory we will find the following files:
 - **example_orfs.faa**: Fasta file with ORF predicted (amino acid) sequences format.
 - **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header up to the first whitespace, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
 - **example_FBL.fna**: input fna file filtered by length (Complementary data).
-- **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes.
+- **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes (Complementary data).
 
 ### 2. acn.sh
-
-./run_acn.sh . . --help
-  Usage: ./ags_compute.bash <options>
-  [-h|--help] [-g|--num_gen_eqs NUM] [-i|--input_fasta  FILE] [-id|--identity NUM]
-  [-is|--input_smrana FILE] [-e|--evalue NUM] [-nr|--number_of_reads NUM]
+```
+See run_acn.sh . . . --help
+  Usage: ./acn.sh <input fna> <ags tsv> <input smrana> <output directory> <options>
+  [-h|--help] [-id|--identity NUM] [-e|--evalue NUM]
   [-l|--length NUM] [-o|--output_prefix CHAR] [-s|--sample_name CHAR]
-  [-scd|--save_completentary_data y|n] [-t|--nslots NUM]
+  [-scd|--save_completentary_data t|f] [-t|--nslots NUM]
 
--h, --help  print this help
--g, --num_gen_eqs number of genome equivalents
+-h, --help print this help
 -e, --evalue  maximum evalue to be used in 16S rRNA filtering (default 1e-15)
--i, --input_fasta  fasta file to annotate the 16S genes
 -id, --identity minimum identity to be used in 16S rRNA filtering (default 85)
--is, --input_smrna precomputed sortmerna output
--l,--length minimum length to be used in 16S rRNA filtering (default 30)
+-l, --length minimum length to be used in 16S rRNA filtering (default 30)
+-ls, --length_ssu 16S rRNA reference length (default E. cloi: 1542bp)
 -nr, --number_of_reads  number of reads (optional: if not given, it  will be computed)
 -o, --output_prefix prefix output name (default sample name)
 -s, --sample_name sample name (default input file name)
--scd, --save_complementary_data y or n, save data used to compute the average genome size (default y)
+-scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
 -t, --nslots  number of slots (used in sortmerna) (default 2)
+-v, --verbose   t or f, run verbosely (default f)
+-w, --overwrite t or f, overwrite current directory (default f)
 
+<input smrna>: precomputed sortmerna blast output
+<ags tsv>: ags.sh output (used to parse the AGS and NGs)
+<input fasta>: fasta file to annotate the 16S rRNA genes (optional)
+```
 
 #### Example
 ```
@@ -75,6 +78,11 @@ bash ../run_acn.sh example.fna example_ags.tsv acn_output \
   --nslots 4 \
   --save_complementary_data t
 ```
-
-
 #### Output
+
+In the acn_output directory we will find the following files:
+- **example_acn.tsv**: file with the sample name and ACN.
+- **example_smrna.blast**: SortMeRNA output (blast format) Complementary data: saved only when the flag --save_complementary_data t is used).
+- **example_smrna.log**: SortMeRNA log Complementary data).
+- **example_smrna.fasta**: Identified 16S rRNA sequences Complementary data).
+
