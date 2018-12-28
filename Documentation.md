@@ -82,7 +82,7 @@ bash ../run_acn.sh example.fna example_ags.tsv acn_output \
 
 In the acn_output directory we will find the following files:
 - **example_acn.tsv**: file with the sample name and ACN.
-- **example_smrna.blast**: SortMeRNA output (blast format) Complementary data: saved only when the flag --save_complementary_data t is used).
+- **example_smrna.blast**: SortMeRNA output (blast format) (Complementary data: saved only when the flag --save_complementary_data t is used).
 - **example_smrna.log**: SortMeRNA log Complementary data).
 - **example_smrna.fasta**: Identified 16S rRNA sequences Complementary data).
 
