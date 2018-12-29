@@ -1,4 +1,4 @@
-Here we will compute the AGS and ACN in a real metagenomic sample of the [Ocean Sampling Day](https://github.com/MicroB3-IS/osd-analysis/wiki/Guide-to-OSD-2014-data)
+Here we will compute the AGS and ACN in a real metagenomic sample of the [Ocean Sampling Day](https://github.com/MicroB3-IS/osd-analysis/wiki/Guide-to-OSD-2014-data).
 
 ### 1. Let's create the environment where we will perform the analyses, and download and uncompress the data
 ```
