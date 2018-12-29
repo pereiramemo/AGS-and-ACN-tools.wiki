@@ -1,6 +1,6 @@
 # Getting started
 
-Here we will compute the AGS and AGS in a read metagenomic sample from the [Ocean Sampling Day](https://github.com/MicroB3-IS/osd-analysis/wiki/Guide-to-OSD-2014-data)
+Here we will compute the AGS and ACN in a real metagenomic sample of the [Ocean Sampling Day](https://github.com/MicroB3-IS/osd-analysis/wiki/Guide-to-OSD-2014-data)
 
 # 1. We create the environment to perform the analysis and download and uncompress the data
 ```
