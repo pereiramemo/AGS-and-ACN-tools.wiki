@@ -35,7 +35,7 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 ```
 #### Output
 
-In the ags_output directory we will find the following files:
+ags.sh creates the `ags_output` directory, where we will find the following files:
 
 - **example_ags.tsv**: File with the AGS and number of genomes (NGs) and total number of base pairs (BPs).
 - **example_orfs.faa**: Fasta file with ORF predicted (amino acid) sequences format.
@@ -80,7 +80,8 @@ See run_acn.sh . . . --help
 ```
 #### Output
 
-In the acn_output directory we will find the following files:
+In the `acn_output` directory we will find the following files:
+
 - **example_acn.tsv**: file with the sample name and ACN.
 - **example_smrna.blast**: SortMeRNA output (blast format) (Complementary data: saved only when the flag --save_complementary_data t is used).
 - **example_smrna.log**: SortMeRNA log Complementary data).
