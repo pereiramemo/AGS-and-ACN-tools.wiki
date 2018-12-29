@@ -84,8 +84,8 @@ Lastly. assuming that we also have the total number of base pairs, we could have
   --bp_total 255147281
 
 ```
-Note: Although we are not providing the data/osd2.fna file, we have to use a "." instead. This is because the second file is always mounted into the docker container as the ORFs file.
-Note2: Since we are not using the length threshold here, there is a small difference (3kb) in relation to the previously computed AGS.
+Note: Although we are not providing the data/osd2.fna file, we have to use a "." instead. This is because the second file is always mounted into the docker container as the ORFs file.  
+Note2: Since we are not using the length threshold here, there is a small difference (3kb) in relation to the previously computed AGS.  
 Note3: When we provide the ORFs file, we should not set a length threshold, unless this threshold was used to filter the metagenomes sequences before predicting the ORFs.
 
 
