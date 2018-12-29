@@ -30,7 +30,8 @@ In this command, we use a threshold of 120bp (i.e., reads shorter than this will
 
 The computed AGS has a size of 2.3 Mbs, which is expected for marine surface metagenomes like the OSD2 (sampled from the English Channel at one meter depth).
 
-### 3. Once we computed the AGS (more specifically the Number of Genomes (NGs)), we can compute the ACN.
+### 3. Once we computed the AGS, we can compute the ACN.
+To compute the ACN, we will have to provide the run_acn.sh script with the file `osd2_ags_output/osd2_ags.tsv`, to get the total Number of Genomes (NGs).
 **Important note**: Since we are using docker, it is necessary to have the ags.sh output in the same folder as the input metagenome to run run_acn.sh.
 
 ```
@@ -48,7 +49,9 @@ Now we can compute the ACN. In this case, we use the default stringent criteria 
 
 The computed ACN is of 1.4. Again, a relatively small value expected to be observed in marine surface waters.
 
-### 4. Alternatively, assuming we have already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save some computation time.
+### 4. Alternatives runs
+
+Assuming we have already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save some computation time.
 
 Let's first download and uncompress the file with the predicted ORFs.
 
