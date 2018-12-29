@@ -42,8 +42,8 @@ Important note: Since we are using docker, to run run_acn.sh it is necessary to 
 ```
 mv osd2_ags_output/osd2_ags.tsv data
 ```
+Now we can compute the ACN. In this case, we use the defauld stringement criteria (evalue = 1e-15, identity = 85, minimum length = 30).
 
-Now we can compute the ACN.
 ```
 "${run_acn}" data/osd2.fna data/osd2_ags.tsv osd2_acn_output \
   --sample_name osd2 \
@@ -90,7 +90,11 @@ Lastly. assumming that we also have the total number of base pairs, we could hav
   --bp_total 255147281
 
 ```
-Note: Although we are not providing the data/osd2.fna file, we have to use a "." instead. This is becaouse the second file is always mounted in the docker container as the ORFs file.
+Note: Although we are not providing the data/osd2.fna file, we have to use a "." instead. This is becaouse the second file is always mounted into the docker container as the ORFs file.
+Note2: Since we are not using a length thresshold here, there is a small difference (3kb) in between both AGS estimations.
+Note3: When we provide the ORFs file to compute the AGS, we should not set a length threshold, unless this threshold was used to filter the sequences before the ORF prediction.
+
+
 
 
 
