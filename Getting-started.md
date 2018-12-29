@@ -36,7 +36,7 @@ The computed AGS has a size of 2.3 Mbs, which is expected for marine surface met
 ```
 mv osd2_ags_output/osd2_ags.tsv data
 ```
-Now we can compute the ACN. In this case, we use the default stringent criteria (evalue = 1e-15, identity = 85, minimum length = 30), name the output directory as osd2_acn_output and save the complementary data.
+Now we can compute the ACN. In this case, we use the default stringent criteria (evalue = 1e-15, identity = 85, minimum length = 30), name the output directory as `osd2_acn_output` and save the complementary data.
 ```
 "${run_acn}" data/osd2.fna data/osd2_ags.tsv osd2_acn_output \
   --sample_name osd2 \
