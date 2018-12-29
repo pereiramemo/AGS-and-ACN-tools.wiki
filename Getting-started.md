@@ -1,8 +1,6 @@
-# Getting started
-
 Here we will compute the AGS and ACN in a real metagenomic sample of the [Ocean Sampling Day](https://github.com/MicroB3-IS/osd-analysis/wiki/Guide-to-OSD-2014-data)
 
-# 1. We create the environment to perform the analysis and download and uncompress the data
+### 1. We create the environment to perform the analysis and download and uncompress the data
 ```
 run_ags=/path-to-ags-acn-dir/run_ags.sh
 run_acn=/path-to-ags-acn-dir/run_ags.sh
@@ -18,7 +16,7 @@ gunzip data/osd2.fna.gz
 ```
 The metagenomic sample we downlaoded contains preprocessed merged pair-end reads, togehter with single-end reads.
 
-# 2. Now we can compute the AGS
+### 2. Now we can compute the AGS
 In this command we will use threshold of 120bp (i.e., reads shorter than this will not be considered to compute the AGS), save the complementary data, and name the output directory as `osd2_ags_output`.
 
 ```
@@ -33,7 +31,7 @@ In this command we will use threshold of 120bp (i.e., reads shorter than this wi
 
 The AGS computed has a size of 2.3 Mbs, which is a relatively small AGS, and is expected for a marine surface metagenomes like the OSD2 (sampled from English Channel at one meter depth).
 
-# 3. Once we have computed the AGS, we can compute the ACN.
+### 3. Once we have computed the AGS, we can compute the ACN.
 Important note: Since we are using docker, to run run_acn.sh it is necessary to have the ags output in the same folder as the input metagneome.
 
 ```
@@ -52,7 +50,7 @@ Now we can compute the ACN. In this case, we use the defauld stringement criteri
 
 The computed ACN is of 1.4. Again, a realively small value commonly found in marine surface waters.
 
-# 4. Alternatively, assuming we had already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save some time.
+### 4. Alternatively, assuming we had already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save some time.
 
 Let's first download and uncompress a file with the previously predicted ORFs.
 
