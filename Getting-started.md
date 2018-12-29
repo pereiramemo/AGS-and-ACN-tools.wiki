@@ -4,9 +4,6 @@ Here we will compute the AGS and ACN in a real metagenomic sample of the [Ocean 
 
 # 1. We create the environment to perform the analysis and download and uncompress the data
 ```
-run_ags=/home/memo/workspace/ags_n_acn/docker_dir/ags/run_ags.sh
-run_acn=/home/memo/workspace/ags_n_acn/docker_dir/acn/run_acn.sh
-
 run_ags=/path-to-ags-acn-dir/run_ags.sh
 run_acn=/path-to-ags-acn-dir/run_ags.sh
 
