@@ -80,7 +80,7 @@ See run_acn.sh . . . --help
 ```
 #### Output
 
-In the `acn_output` directory we will find the following files:
+In the `acn_output` directory we will find:
 
 - **example_acn.tsv**: file with the sample name and ACN.
 - **example_smrna.blast**: SortMeRNA output (blast format) (Complementary data: saved only when the flag --save_complementary_data t is used).
