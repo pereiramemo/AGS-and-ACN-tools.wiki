@@ -47,11 +47,9 @@ Now we can compute the ACN. In this case, we use the default stringent criteria 
   --save_complementary_data t
 ```
 
-The computed ACN is of 1.4. Again, a relatively small value expected to be observed in marine surface waters.
+The computed ACN has a value of 1.4. Again, a relatively small value expected to be observed in marine surface waters.
 
-### 4. Alternatives runs
-
-Assuming we have already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save some computation time.
+### 4. Assuming we have already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save us some computation time.
 
 Let's first download and uncompress the file with the predicted ORFs.
 
@@ -73,7 +71,7 @@ And now compute the AGS. Since we are providing the ORFs file, the ORFs predicti
   --save_complementary_data t
 
 ```
-Lastly. assuming that we also have the total number of base pairs, we could have used the following command:
+Lastly, assuming that we also have the total number of base pairs, we could have used the following command:
 ```
 "${run_ags}" . data/osd2.faa osd2_ags_output2 \
   --sample_name osd2 \
@@ -85,8 +83,8 @@ Lastly. assuming that we also have the total number of base pairs, we could have
 
 ```
 Note: Although we are not providing the data/osd2.fna file, we have to use a "." instead. This is because the second file is always mounted into the docker container as the ORFs file.  
-Note2: Since we are not using the length threshold here, there is a small difference (3kb) in relation to the previously computed AGS.  
-Note3: When we provide the ORFs file, we should not set a length threshold, unless this threshold was used to filter the metagenomes sequences before predicting the ORFs.
+Note2: Since we are not using the length threshold here (--length 120), there is a small difference (3kb) compared to the previously computed AGS.  
+Note3: When we provide an ORFs file, we should not set a length threshold, unless this threshold was used to filter the metagenome sequences before predicting the ORFs.
 
 
 
