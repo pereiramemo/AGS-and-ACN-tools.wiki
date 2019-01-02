@@ -47,16 +47,14 @@ ags.sh creates the `ags_output` directory, where we will find the following file
 See run_acn.sh . . . --help
   Usage: ./acn.sh <input fna> <ags tsv> <input smrana> <output directory> <options>
   [-h|--help] [-e|--evalue NUM] [-id|--identity NUM]
-  [-l|--length NUM] [-ls|--length_ssu NUM] [nr|number_of_reads NUM] 
-  [-o|--output_prefix CHAR] [-s|--sample_name CHAR] 
-  [-scd|--save_completentary_data t|f] [-t|--nslots NUM]
+  [-l|--length NUM] [-ls|--length_ssu NUM] [-o|--output_prefix CHAR] 
+  [-s|--sample_name CHAR] [-scd|--save_completentary_data t|f] [-t|--nslots NUM]
 
 -h, --help print this help
 -e, --evalue  maximum evalue to be used in 16S rRNA filtering (default 1e-15)
 -id, --identity minimum identity to be used in 16S rRNA filtering (default 85)
 -l, --length minimum length to be used in 16S rRNA filtering (default 30)
 -ls, --length_ssu 16S rRNA reference length (default E. cloi: 1542bp)
--nr, --number_of_reads  number of reads (optional: if not given, it  will be computed)
 -o, --output_prefix prefix output name (default sample name)
 -s, --sample_name sample name (default input file name)
 -scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
@@ -65,7 +63,7 @@ See run_acn.sh . . . --help
 -w, --overwrite t or f, overwrite current directory (default f)
 
 <input smrna>: precomputed sortmerna blast output
-<ags tsv>: ags.sh output (used to parse the AGS and NGs)
+<ags tsv>: ags.sh output (used to parse the NGs)
 <input fasta>: fasta file to annotate the 16S rRNA genes (optional)
 ```
 
