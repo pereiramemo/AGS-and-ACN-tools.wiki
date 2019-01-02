@@ -1,4 +1,4 @@
-The run_ags.sh and run_acn.sh scripts run the docker images, which include all the code, dependencies and data used to compute the Average Genome Size (AGS) and the 16S rRNA gene Average Copy Number (ACN). Given that we are using [docker](https://www.docker.com/), if your computer user is not in the [docker group](https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user) in Linux or Mac OS, the run_\*.bash scripts have to be executed with sudo.
+The run_ags.sh and run_acn.sh, scripts run the docker images, which include all the code, dependencies, and data used to compute the Average Genome Size (AGS) and the 16S rRNA gene Average Copy Number (ACN). Given that we are using [docker](https://www.docker.com/) if your computer user is not in the [docker group](https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user) in Linux or Mac OS, the run_\*.bash scripts have to be executed with sudo.
 
 
 ### 1. ags.sh
@@ -12,7 +12,6 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 -b, --bp_total total number of base pairs. It will be computed if not given
 -l, --length  minimum length used to filter by length
 -o, --output_prefix prefix output name (default sample name)
--od, --output_dir output directory
 -s, --sample_name sample name (default input file name)
 -scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
 -t, --nslots  number of slots (used in UProC and FraggeneScanPlus) (default 2)
@@ -38,8 +37,8 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 ags.sh creates the `ags_output` directory, where we will find the following files:
 
 - **example_ags.tsv**: File with the AGS and number of genomes (NGs) and total number of base pairs (BPs).
-- **example_orfs.faa**: Fasta file with ORF predicted (amino acid) sequences format.
-- **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header up to the first whitespace, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
+- **example_orfs.faa**: Fasta file with ORF predicted (amino acid) sequences.
+- **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
 - **example_FBL.fna**: input fna file filtered by length (Complementary data).
 - **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes (Complementary data).
 
@@ -47,8 +46,9 @@ ags.sh creates the `ags_output` directory, where we will find the following file
 ```
 See run_acn.sh . . . --help
   Usage: ./acn.sh <input fna> <ags tsv> <input smrana> <output directory> <options>
-  [-h|--help] [-id|--identity NUM] [-e|--evalue NUM]
-  [-l|--length NUM] [-o|--output_prefix CHAR] [-s|--sample_name CHAR]
+  [-h|--help] [-e|--evalue NUM] [-id|--identity NUM]
+  [-l|--length NUM] [-ls|--length_ssu NUM] [nr|number_of_reads NUM] 
+  [-o|--output_prefix CHAR] [-s|--sample_name CHAR] 
   [-scd|--save_completentary_data t|f] [-t|--nslots NUM]
 
 -h, --help print this help
@@ -60,7 +60,7 @@ See run_acn.sh . . . --help
 -o, --output_prefix prefix output name (default sample name)
 -s, --sample_name sample name (default input file name)
 -scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
--t, --nslots  number of slots (used in sortmerna) (default 2)
+-t, --nslots  number of slots (used in SortMeRNA) (default 2)
 -v, --verbose   t or f, run verbosely (default f)
 -w, --overwrite t or f, overwrite current directory (default f)
 
@@ -84,6 +84,6 @@ In the `acn_output` directory we will find:
 
 - **example_acn.tsv**: file with the sample name and ACN.
 - **example_smrna.blast**: SortMeRNA output (blast format) (Complementary data: saved only when the flag --save_complementary_data t is used).
-- **example_smrna.log**: SortMeRNA log Complementary data).
-- **example_smrna.fasta**: Identified 16S rRNA sequences Complementary data).
+- **example_smrna.log**: SortMeRNA log (Complementary data).
+- **example_smrna.fasta**: Identified 16S rRNA gene sequences (Complementary data).
 
