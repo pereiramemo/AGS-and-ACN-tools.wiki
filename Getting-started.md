@@ -2,6 +2,9 @@ Here we will compute the AGS and ACN in a real metagenomic sample of the [Ocean 
 
 ### 1. Let's create the environment where we will perform the analyses, and download and uncompress the data
 ```
+run_ags=/home/memo/workspace/ags_n_acn/run_ags.sh
+run_acn=/home/memo/workspace/ags_n_acn/run_acn.sh
+
 run_ags=/path-to-ags-acn-dir/run_ags.sh
 run_acn=/path-to-ags-acn-dir/run_ags.sh
 
@@ -36,10 +39,11 @@ To compute the ACN, we will have to provide the run_acn.sh script with the file 
 
 ```
 mv osd2_ags_output/osd2_ags.tsv data
+mv osd2_ags_output/osd2_FBL.fna data
 ```
 Now we can compute the ACN. In this case, we use the default stringent criteria (evalue = 1e-15, identity = 85, minimum length = 30), name the output directory as `osd2_acn_output` and save the complementary data.
 ```
-"${run_acn}" data/osd2.fna data/osd2_ags.tsv osd2_acn_output \
+"${run_acn}" data/osd2_FBL.fna data/osd2_ags.tsv osd2_acn_output2 \
   --sample_name osd2 \
   --verbose t \
   --overwrite t \
@@ -47,7 +51,7 @@ Now we can compute the ACN. In this case, we use the default stringent criteria 
   --save_complementary_data t
 ```
 
-The computed ACN has a value of 1.4. Again, a relatively small value expected to be observed in marine surface waters.
+The computed ACN has a value of 1.34. Again, a relatively small value expected to be observed in marine surface waters.
 
 ### 4. Assuming we have already predicted the Open Reading Frames (ORFs) in osd2.fna, we could have used these to compute the AGS and save us some computation time.
 
