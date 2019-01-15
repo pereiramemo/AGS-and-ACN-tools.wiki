@@ -12,7 +12,7 @@ mkdir -p ags_acn_example/data
 cd ags_acn_example
 
 wget -O  data/osd2.fna.gz \
-"https://owncloud.mpi-bremen.de/index.php/s/9Wo51ltM1SqqnGU/download" 
+"https://github.com/pereiramemo/AGS-and-ACN-tools/raw/master/data/osd2.fna.gz" 
 
 gunzip data/osd2.fna.gz
 ```
@@ -59,7 +59,7 @@ Let's first download and uncompress the file with the predicted ORFs.
 
 ```
 wget -O  data/osd2.faa.gz \
-"https://owncloud.mpi-bremen.de/index.php/s/XhW84fmxjAtnNFL/download"
+"https://github.com/pereiramemo/AGS-and-ACN-tools/raw/master/data/osd2.faa.gz"
 
 gunzip data/osd2.faa.gz
 
