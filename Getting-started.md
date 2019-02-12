@@ -61,7 +61,7 @@ wget -O  data/TARA_023_SRF_redu2M.faa.gz \
 
 gunzip data/TARA_023_SRF_redu2M.faa.gz
 ```
-And now we will compute the AGS. Since we are providing the ORFs file, the ORFs prediction step will be skipped. Notice that we still have the data/TARA_023_SRF_redu2M.fna as an input. This file is used to compute the total number of base pairs.
+And now we will compute the AGS. Since we are providing the ORFs file, the ORFs prediction step will be skipped. Notice that we still have the `data/TARA_023_SRF_redu2M.fna` as an input. This file is used to compute the total number of base pairs.
 
 ```
 "${run_ags}" data/TARA_023_SRF_redu2M.fna data/TARA_023_SRF_redu2M.faa tara_023_srf_ags_output2 \
@@ -71,7 +71,7 @@ And now we will compute the AGS. Since we are providing the ORFs file, the ORFs 
   --nslots 2 \
   --save_complementary_data t
 ```
-Lastly, assuming that we also have the total number of base pairs (in this case we can get it from the tara_023_srf_ags_output2/tara_023_srf_ags.tsv file), we could use the following command:
+Lastly, assuming that we also have the total number of base pairs (in this case we can get it from the `tara_023_srf_ags_output2/tara_023_srf_ags.tsv` file), we could use the following command:
 ```
 "${run_ags}" data/. data/TARA_023_SRF_redu2M.faa tara_023_srf_ags_output3 \
   --sample_name tara_023_srf \
@@ -81,8 +81,8 @@ Lastly, assuming that we also have the total number of base pairs (in this case 
   --save_complementary_data t \
   --bp_total 305950666
 ```
-Note3: Although we are not providing the data/TARA_023_SRF_redu2M.fna file, we have to use `data/.` instead. This is because the second file is always mounted into the docker container as the ORFs file.  
-Note4: Since we are not using the length threshold here (--length 100), there is a small difference (~51kbps (i.e., 2.5%)) compared to the previously computed AGS.  
+Note3: Although we are not providing the `data/TARA_023_SRF_redu2M.fna file`, we have to use `data/.` instead. This is because the second file is always mounted into the docker container as the ORFs file.  
+Note4: Since we are not using the length threshold here (`--length 100`), there is a small difference (~51kbps (i.e., 2.5%)) compared to the previously computed AGS.  
 Note5: When we provide an ORFs file, we should not set a length threshold, unless this threshold was used to filter the metagenome sequences before predicting the ORFs.
 
 
