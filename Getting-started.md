@@ -81,7 +81,7 @@ Lastly, assuming that we also have the total number of base pairs (in this case 
   --save_complementary_data t \
   --bp_total 305950666
 ```
-Note3: Although we are not providing the data/TARA_023_SRF_redu2M.fna file, we have to use a "." instead. This is because the second file is always mounted into the docker container as the ORFs file.  
+Note3: Although we are not providing the data/TARA_023_SRF_redu2M.fna file, we have to use "data/." instead. This is because the second file is always mounted into the docker container as the ORFs file.  
 Note4: Since we are not using the length threshold here (--length 100), there is a small difference (~51kbps (i.e., 2.5%)) compared to the previously computed AGS.  
 Note5: When we provide an ORFs file, we should not set a length threshold, unless this threshold was used to filter the metagenome sequences before predicting the ORFs.
 
