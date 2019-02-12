@@ -38,7 +38,10 @@ Note1: Although changing the stringent criteria might change the actual ACN by a
 **Note2 (very important)**: Since we are using docker, it is necessary to have all the input data to run the run_acn.sh script in the same directory.
 
 ```
-"${run_acn}" tara_023_srf_ags_output/tara_023_srf_FBL.fna tara_023_srf_ags_output/tara_023_srf_ags.tsv tara_023_srf_acn_output \
+"${run_acn}" \
+  tara_023_srf_ags_output/tara_023_srf_FBL.fna \
+  tara_023_srf_ags_output/tara_023_srf_ags.tsv \
+  tara_023_srf_acn_output \
   --sample_name tara_023_srf \
   --evalue 1e-10 \
   --identity 80 \
@@ -64,7 +67,9 @@ gunzip data/TARA_023_SRF_redu2M.faa.gz
 And now we will compute the AGS. Since we are providing the ORFs file, the ORFs prediction step will be skipped. Notice that we still have the `data/TARA_023_SRF_redu2M.fna` as an input. This file is used to compute the total number of base pairs.
 
 ```
-"${run_ags}" data/TARA_023_SRF_redu2M.fna data/TARA_023_SRF_redu2M.faa tara_023_srf_ags_output2 \
+"${run_ags}" \
+  data/TARA_023_SRF_redu2M.fna data/TARA_023_SRF_redu2M.faa \
+  tara_023_srf_ags_output2 \
   --sample_name tara_023_srf \
   --verbose t \
   --overwrite t \
