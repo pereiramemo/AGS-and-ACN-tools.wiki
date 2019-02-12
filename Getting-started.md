@@ -31,7 +31,7 @@ In this command, we will use a threshold of 100 bps (i.e., reads shorter than th
 The computed AGS has a size of 2.05 Mbs, which is expected for marine surface metagenomes like this (sampled from the Mediterranean Sea at five meters depth).
 
 ### 3. Once we computed the AGS, we can compute the ACN.
-In this command, we will provide the run_acn.sh script with the file `tara_023_srf_ags_output/tara_023_srf_ags.tsv`, to get the total Number of Genomes (NGs).
+Here, we will provide the run_acn.sh script with the file `tara_023_srf_ags_output/tara_023_srf_ags.tsv`, to get the total Number of Genomes (NGs).
 Also, we will name the output directory as `tara_023_srf_acn_output`, save the complementary data, and filter the 16S rRNA gene sequences with the following stringent criteria: evalue = 1e-10, identity = 80, minimum length = 30.  
 
 Note1: Although changing the stringent criteria might change the actual ACN by a few decimal points, using a high or low stringent criteria for comparative purposes will very likely produce the same results (as long as all metagenomes are processed using the same stringent criteria).  
@@ -81,7 +81,7 @@ Lastly, assuming that we also have the total number of base pairs (in this case 
   --save_complementary_data t \
   --bp_total 305950666
 ```
-Note3: Although we are not providing the data/TARA_023_SRF_redu2M.fna file, we have to use "data/." instead. This is because the second file is always mounted into the docker container as the ORFs file.  
+Note3: Although we are not providing the data/TARA_023_SRF_redu2M.fna file, we have to use `data/.` instead. This is because the second file is always mounted into the docker container as the ORFs file.  
 Note4: Since we are not using the length threshold here (--length 100), there is a small difference (~51kbps (i.e., 2.5%)) compared to the previously computed AGS.  
 Note5: When we provide an ORFs file, we should not set a length threshold, unless this threshold was used to filter the metagenome sequences before predicting the ORFs.
 
