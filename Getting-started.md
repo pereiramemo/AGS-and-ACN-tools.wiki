@@ -54,7 +54,7 @@ Note1: Although changing the stringent criteria might change the actual ACN by a
 
 The computed ACN has a value of 1.67. Again, a relatively small value expected to be observed in marine surface waters.
 
-### 4. Assuming we have already predicted the Open Reading Frames (ORFs) in the TARA_023_SRF metagenome,  we could use these to compute the AGS and save us some computation time.
+### 4. Assuming we have already predicted the Open Reading Frames (ORFs) in the TARA_023_SRF metagenome, we could have used these to compute the AGS and save us some computation time.
 
 Let's first download and uncompress the ORFs file.
 
@@ -76,7 +76,7 @@ And now we will compute the AGS. Since we are providing the ORFs file, the ORFs 
   --nslots 2 \
   --save_complementary_data t
 ```
-Lastly, assuming that we also have the total number of base pairs (in this case we can get it from the `tara_023_srf_ags_output2/tara_023_srf_ags.tsv` file), we could use the following command:
+Lastly, assuming that we also have the total number of base pairs (in this case we can get it from the `tara_023_srf_ags_output2/tara_023_srf_ags.tsv` file), we could have used the following command:
 ```
 "${run_ags}" data/. data/TARA_023_SRF_redu2M.faa tara_023_srf_ags_output3 \
   --sample_name tara_023_srf \
