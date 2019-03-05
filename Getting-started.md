@@ -34,7 +34,7 @@ The computed AGS has a size of 2.05 Mbs, which is expected for marine surface me
 Here, we will provide the run_acn.sh script with the file `tara_023_srf_ags_output/tara_023_srf_ags.tsv`, to get the total Number of Genomes (NGs).
 Also, we will name the output directory as `tara_023_srf_acn_output`, save the complementary data, and filter the 16S rRNA gene sequences with the following stringent criteria: evalue = 1e-10, identity = 80, minimum length = 30.  
 
-Note1: Although changing the stringent criteria might change the actual ACN by a few decimal points, using a high or low stringent criteria for comparative purposes will very likely produce the same results (as long as all metagenomes are processed using the same stringent criteria).  
+Note1: Although changing the stringent criteria might change the actual ACN by a few centesimal points, using a high or low stringent criteria for comparative purposes will very likely produce the same results (as long as all metagenomes are processed using the same stringent criteria).  
 **Note2 (very important)**: Since we are using docker, it is necessary to have all the input data to run the run_acn.sh script in the same directory.
 
 ```
