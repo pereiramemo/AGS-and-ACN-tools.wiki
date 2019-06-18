@@ -3,14 +3,16 @@ The run_ags.sh and run_acn.sh scripts run the docker images, which include all t
 
 ### 1. ags.sh
 ```
+See run_ags.sh . . . --help
 Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
-  [-h|--help] [-b|-bp_total INT] [-l|--length INT] [-o|--output_prefix CHAR] 
-  [-s|--sample_name CHAR] [-scd|--save_completentary_data t|f] [-t|--nslots INT] 
-  [-v|--verbose t|f] [-w|--overwrite t|f] 
+  [-h|--help] [-b|-bp_total INT] [-lf|--min_length INT] [-lt|--max_length INT]
+  [-o|--output_prefix CHAR] [-s|--sample_name CHAR] [-scd|--save_completentary_data t|f]
+  [-t|--nslots INT] [-v|--verbose t|f] [-w|--overwrite t|f]
 
 -h, --help  print this help
 -b, --bp_total total number of base pairs. It will be computed if not given
--l, --length  minimum length used to filter by length
+-lf, --min_length  minimum length used to filter reads by length
+-lt, --max_length  maximum length used to trim reads
 -o, --output_prefix prefix output name (default sample name)
 -s, --sample_name sample name (default input file name)
 -scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
@@ -25,7 +27,7 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 #### Example
 ```
 ./run_ags.sh example.fna ags_output \
-  --length 100 \
+  --min_length 100 \
   --sample_name example \
   --verbose t \
   --overwrite t \
