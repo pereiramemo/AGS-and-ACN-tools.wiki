@@ -40,7 +40,7 @@ ags.sh creates the `ags_output` directory, where we will find the following file
 
 - **example_ags.tsv**: File with the AGS and number of genomes (NGs) and total number of base pairs (BPs).
 - **example_orfs.faa**: Fasta file with ORF predicted (amino acid) sequences.
-- **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header, sequence length, predicted protein, classification score (Complementary data: saved only when the flag --save_complementary_data t is used).
+- **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header, sequence length, predicted protein, classification score (Complementary data: saved only when the flag `--save_complementary_data t` is used).
 - **example_FBL.fna**: input fna file with filtered and/or trimmed reads (Complementary data).
 - **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes (Complementary data).
 
