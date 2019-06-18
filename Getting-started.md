@@ -68,7 +68,8 @@ And now we will compute the AGS. Since we are providing the ORFs file, the ORFs 
 
 ```
 "${run_ags}" \
-  data/TARA_023_SRF_redu2M.fna data/TARA_023_SRF_redu2M.faa \
+  data/TARA_023_SRF_redu2M.fna \
+  data/TARA_023_SRF_redu2M.faa \
   tara_023_srf_ags_output2 \
   --sample_name tara_023_srf \
   --verbose t \
@@ -78,7 +79,10 @@ And now we will compute the AGS. Since we are providing the ORFs file, the ORFs 
 ```
 Lastly, assuming that we also have the total number of base pairs (in this case we can get it from the `tara_023_srf_ags_output2/tara_023_srf_ags.tsv` file), we could have used the following command:
 ```
-"${run_ags}" data/. data/TARA_023_SRF_redu2M.faa tara_023_srf_ags_output3 \
+"${run_ags}" \
+  data/. \
+  data/TARA_023_SRF_redu2M.faa \
+  tara_023_srf_ags_output3 \
   --sample_name tara_023_srf \
   --verbose t \
   --overwrite t \
