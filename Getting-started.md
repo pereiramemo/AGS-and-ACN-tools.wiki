@@ -4,7 +4,7 @@ Here we will compute the AGS and ACN in a real metagenomic sample of the [TARA O
 In this example, we are going to use the metagenomic sample TARA_023_SRF_0.22-1.6. To make things easy and quick, this sample has already been preprocessed and randomly subsampled to two million reads.
 ```
 run_ags=/path-to-ags-acn-dir/run_ags.sh
-run_acn=/path-to-ags-acn-dir/run_ags.sh
+run_acn=/path-to-ags-acn-dir/run_acn.sh
 
 mkdir -p ags_acn_example/data
 cd ags_acn_example
