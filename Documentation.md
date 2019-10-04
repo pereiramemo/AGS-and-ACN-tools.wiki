@@ -15,7 +15,7 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 --overwrite t|f                 overwrite current directory (default f)
 --sample_name                   sample name (default input file name)
 --save_complementary_data t|f   save data used to compute the average genome size (default f)
---train_file_name CHAR          file name containing the model parameters (used in [FragGeneScanPlusPlus](https://github.com/unipept/FragGeneScanPlusPlus)) (default illumina_5)
+--train_file_name CHAR          file name containing the model parameters (used in [FragGeneScanPlusPlus](https://github.com/unipept/FragGeneScanPlusPlus) ) (default illumina_5)
 --verbose t|f                   run verbosely (default f)
 
 
