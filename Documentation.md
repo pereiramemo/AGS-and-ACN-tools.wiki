@@ -43,7 +43,7 @@ ags.sh creates the `ags_output` directory, where we will find the following file
 - **example_FBL.fna**: input fna file with filtered and/or trimmed reads (Complementary data).
 - **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes (Complementary data).
 
-#### Notes:
+#### Note:
 The input file names to run FragGeneScanPlusPlus (i.e., using --train_file_name) are: 
 ```
 [sanger_5] for Sanger sequencing reads with about 0.5% error rate
