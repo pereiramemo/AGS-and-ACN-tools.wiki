@@ -10,7 +10,7 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 --bp_total NUM                  total number of base pairs. It will be computed if not given
 --max_length NUM                maximum length used to trim reads (from the 3' end)
 --min_length NUM                minimum length used to filter reads by length
---nslots NUM                    number of slots (used in BBDuk UProC and FragGeneScanPlusPlus) (default 2)
+--nslots NUM                    number of slots (used in BBDuk, UProC, and FragGeneScanPlusPlus) (default 2)
 --output_prefix CHAR            prefix output name (default sample name)
 --overwrite t|f                 overwrite current directory (default f)
 --sample_name                   sample name (default input file name)
