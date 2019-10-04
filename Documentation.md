@@ -15,9 +15,8 @@ Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
 --overwrite t|f                 overwrite current directory (default f)
 --sample_name                   sample name (default input file name)
 --save_complementary_data t|f   save data used to compute the average genome size (default f)
---train_file_name CHAR          file name containing the model parameters (used in [FragGeneScanPlusPlus](https://github.com/unipept/FragGeneScanPlusPlus) ) (default illumina_5)
+--train_file_name CHAR          file name containing the model parameters (used in FragGeneScanPlusPlus) (default illumina_5)
 --verbose t|f                   run verbosely (default f)
-
 
 <input orfs>: ORFs fasta file used to annotate the single-copy genes
 <input fna>: Fasta file used to predict ORFs (if no ORFs file is given); This file will be also used to compute the total number of base pairs
@@ -43,6 +42,20 @@ ags.sh creates the `ags_output` directory, where we will find the following file
 - **example_uout.csv**: UProC output with the columns sequence number (starting from 1), sequence header, sequence length, predicted protein, classification score (Complementary data: saved only when the flag `--save_complementary_data t` is used).
 - **example_FBL.fna**: input fna file with filtered and/or trimmed reads (Complementary data).
 - **example_single_cogs_count.tsv**: Count of BPs classified into the 35 single copy genes (Complementary data).
+
+#### Notes:
+The input file names to run FragGeneScanPlusPlus (i.e., using --train_file_name) are: 
+```
+[sanger_5] for Sanger sequencing reads with about 0.5% error rate
+[sanger_10] for Sanger sequencing reads with about 1% error rate
+[454_5] for 454 pyrosequencing reads with about 0.5% error rate
+[454_10] for 454 pyrosequencing reads with about 1% error rate
+[454_30] for 454 pyrosequencing reads with about 3% error rate
+[illumina_1] for Illumina sequencing reads with about 0.1% error rate
+[illumina_5] for Illumina sequencing reads with about 0.5% error rate
+[illumina_10] for Illumina sequencing reads with about 1% error rate
+```
+(taken from the instructions of [FragGeneScanPlusPlus](https://github.com/unipept/FragGeneScanPlusPlus))
 
 ### 2. acn.sh
 ```
