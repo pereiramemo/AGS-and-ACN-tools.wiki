@@ -44,8 +44,8 @@ Note1: Although changing the stringent criteria might change the actual ACN by a
   tara_023_srf_acn_output \
   --sample_name tara_023_srf \
   --evalue 1e-10 \
-  --identity 80 \
-  --length 30 \
+  --min_identity 80 \
+  --min_length 30 \
   --verbose t \
   --overwrite t \
   --nslots 2 \
