@@ -5,23 +5,23 @@ The run_ags.sh and run_acn.sh scripts run the docker images, which include all t
 ```
 See run_ags.sh . . . --help
 Usage: ./run_ags.sh <input fna> <input orfs> <output directory> <options>
-  [-h|--help] [-b|-bp_total INT] [-lf|--min_length INT] [-lt|--max_length INT]
-  [-o|--output_prefix CHAR] [-s|--sample_name CHAR] [-scd|--save_completentary_data t|f]
-  [-t|--nslots INT] [-v|--verbose t|f] [-w|--overwrite t|f]
 
--h, --help  print this help
--b, --bp_total total number of base pairs. It will be computed if not given
--lf, --min_length  minimum length used to filter reads by length
--lt, --max_length  maximum length used to trim reads (from the 3' end)
--o, --output_prefix prefix output name (default sample name)
--s, --sample_name sample name (default input file name)
--scd, --save_complementary_data t or f, save data used to compute the average genome size (default f)
--t, --nslots  number of slots (used in UProC and FraggeneScanPlus) (default 2)
--v, --verbose   t or f, run verbosely (default f)
--w, --overwrite t or f, overwrite current directory (default f)
+--help                          print this help
+--bp_total NUM                  total number of base pairs. It will be computed if not given
+--max_length NUM                maximum length used to trim reads (from the 3' end)
+--min_length NUM                minimum length used to filter reads by length
+--nslots NUM                    number of slots (used in BBDuk UProC and FragGeneScanPlusPlus) (default 2)
+--output_prefix CHAR            prefix output name (default sample name)
+--overwrite t|f                 overwrite current directory (default f)
+--sample_name                   sample name (default input file name)
+--save_complementary_data t|f   save data used to compute the average genome size (default f)
+--train_file_name CHAR          file name containing the model parameters (used in [FragGeneScanPlusPlus](https://github.com/unipept/FragGeneScanPlusPlus)) (default illumina_5)
+--verbose t|f                   run verbosely (default f)
 
-<input orfs>: ORFs fasta file used to annotate the single copy genes
+
+<input orfs>: ORFs fasta file used to annotate the single-copy genes
 <input fna>: Fasta file used to predict ORFs (if no ORFs file is given); This file will be also used to compute the total number of base pairs
+
 ```
 
 #### Example
