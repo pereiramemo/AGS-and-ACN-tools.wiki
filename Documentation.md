@@ -60,7 +60,7 @@ The input file names to run FragGeneScanPlusPlus (i.e., using --train_file_name)
 ### 2. acn.sh
 ```
 See run_acn.sh . . . --help
-Usage: ./acn.sh <input fna> <ags tsv> <input smrana> <output directory> <options>
+Usage: ./run_acn.sh <input fna> <ags tsv> <input smrana> <output directory> <options>
  
 --help                          print this help
 --evalue NUM                    e-value to be used in 16S rRNA filtering (default 1e-15)
