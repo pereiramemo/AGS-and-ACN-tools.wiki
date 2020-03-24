@@ -72,8 +72,8 @@ Usage: ./run_acn.sh <input fna> <ags tsv> <input smrana> <output directory> <opt
 --overwrite t|f                 overwrite current directory (default f)
 --sample_name CHAR              sample name (default input file name)
 --save_complementary_data t|f   save data used to compute the average genome size (default f)
+--smrna_mem NUM                 Mbytes used to load reads into memory (used in SortMeRNA) (default 1024; maximum 4096)
 --verbose t|f                   run verbosely (default f)
-
 
 <input smrna>: precomputed sortmerna blast output
 <ags tsv>: ags.sh output (used to parse the NGs)
