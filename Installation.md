@@ -6,7 +6,7 @@ Before running any of these tools, it is necessary to install [docker](https://w
 
 Then just clone the GitHub repository:
 ```
-git clone git@github.com:pereiramemo/AGS-and-ACN-tools.git
+git clone https://github.com/pereiramemo/AGS-and-ACN-tools.git
 ```
 
 Both images are in [dockerhub](https://hub.docker.com/) and will be downloaded automatically the first time you run the run_*.sh scripts. Downloading the first image (epereira/ags) may take a few minutes (depending on your internet speed connection), since it contains an [UProC](http://uproc.gobics.de/) database of single copy genes.
