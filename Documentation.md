@@ -98,3 +98,8 @@ In the `acn_output` directory we will find:
 - **example_smrna.log**: SortMeRNA log (Complementary data).
 - **example_smrna.fasta**: Identified 16S rRNA gene sequences (Complementary data).
 
+#### Note:
+SortMeRNA is executed with low stringent criteria (i.e., evalue <= 1e-1), and the filtering to compute the 16S rRNA gene coverage (based on the --evalue, --min_identity, and --min_length flags) is performed on its blast output file. Thus, SortMeRNA output files may contain other sequences besides the ones used to compute the ACN. The rationale behind this is to be able to reuse the SortMeRNA output to test different parameters.
+
+
+
